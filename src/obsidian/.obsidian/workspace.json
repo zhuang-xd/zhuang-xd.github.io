@@ -30,8 +30,33 @@
               "icon": "lucide-file",
               "title": "视频录制分辨率开发设计文档"
             }
+          },
+          {
+            "id": "eaa5b153c643adbe",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "private/chamsion/doc/1代眼镜-g5k61/电池电量显示与电压阈值.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "电池电量显示与电压阈值"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -176,7 +201,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "分辨率",
+                "query": "电量上报",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -208,25 +233,28 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "c107b08f0caa4f31",
+  "active": "eaa5b153c643adbe",
   "lastOpenFiles": [
-    "private/chamsion/tools/glass_v1/3303_burn/g5k6_Flash.img",
-    "private/chamsion/tools/glass_v1/3303_burn/0A515151.img",
-    "private/chamsion/tools/glass_v1/3303_burn/~$K6烧录步骤.doc",
-    "private/chamsion/doc/2代眼镜-g5t71/视频录制分辨率/视频录制分辨率app开发文档.md",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/common/device/usb/host/usb_storage.c.d",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/common/device/usb/host/usb_host.c.d",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/cpu/br28/clock_manager.c.d",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/cpu/br28/chargestore.c.d",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/cpu/br28/charge.c.d",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/cpu/br28/audio_sync.c.d",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/cpu/br28/audio_link.c.d",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/cpu/br28/audio_general.c.d",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/cpu/br28/audio_enc.c.d",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/cpu/br28/audio_effect_develop.c.d",
+    "private/chamsion/code/jl/out/jl7016g/sdk/cpu/br28/tools/download/earphone/03.26.01.00-添加富瀚启动看门狗.ufw",
+    "private/chamsion/doc/2代眼镜-g5t71/电量主动上报/电量主动上报设计计划.md",
+    "private/chamsion/doc/2代眼镜-g5t71/充电状态主动上报/充电状态主动上报设计方案.md",
+    "private/daily/2026-11-30（49周）.md",
     "private/chamsion/doc/2代眼镜-g5t71/视频录制分辨率/视频录制分辨率开发设计文档.md",
+    "private/chamsion/doc/2代眼镜-g5t71/视频录制分辨率/视频录制分辨率app开发文档.md",
     "private/daily/2026-07-27（31周）.md",
     "private/chamsion/code/test/CytG5K6-ble/docs/shabing/拍照识图分辨率设置指令0x71.md",
     "private/chamsion/code/jl/out/CytG5K6-ble - 副本/docs/shabing/拍照识图分辨率设置指令0x71.md",
     "private/daily/2026-11-27（48周）.md",
-    "posts/未命名.base",
-    "private/chamsion/doc/1代眼镜-g5k61/ota/杰理OTA外接库开发文档(Android)_v1.11.0.pdf",
-    "private/chamsion/code/jl/out/jl7016g/sdk/user/trans/err.log.temp",
-    "private/chamsion/code/jl/out/jl7016g/sdk/user/trans/err.log",
-    "private/chamsion/code/jl/out/jl7016g/sdk/user/trans/run.log",
-    "private/chamsion/code/jl/out/jl7016g/sdk/user/trans/in.txt",
-    "private/chamsion/code/jl/out/jl7016g/sdk/user/trans/code.exe",
-    "private/chamsion/code/jl/out/jl7016g/sdk/user/trans/Unlock.exe",
     "private/chamsion/code/jl/out/yunqu/Glasses/app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp",
     "private/chamsion/code/jl/out/yunqu/Glasses/app/src/main/res/mipmap-xhdpi/ic_launcher.webp",
     "private/chamsion/code/jl/out/yunqu/Glasses/app/src/main/res/mipmap-mdpi/ic_launcher_round.webp",
@@ -252,9 +280,6 @@
     "private/daily/2026-11-16（47周）.md",
     "private/read/未命名.md",
     "posts/git：拉取远程代码时和本地代码有冲突的解决方法.md",
-    "private/daily/2026-11-13（46周）.md",
-    "private/chamsion/doc/2代眼镜-g5t71/新手引导/正式App新手引导开发文档.md",
-    "private/chamsion/doc/2代眼镜-g5t71/佩戴检测/佩戴检测app开发文档.md",
-    "private/chamsion/doc/2代眼镜-g5t71/佩戴检测/佩戴检测模块方案设计.md"
+    "private/daily/2026-11-13（46周）.md"
   ]
 }
