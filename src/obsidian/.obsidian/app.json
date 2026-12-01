@@ -16,7 +16,8 @@
   "showInlineTitle": false,
   "userIgnoreFilters": [
     "templates/",
-    "private/others/"
+    "private/others/",
+    "private/chamsion/code/"
   ],
   "openBehavior": "daily"
 }
