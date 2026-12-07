@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "private/chamsion/doc/2代眼镜-g5t71/恢复出厂设置/恢复出厂设置app开发文档.md",
+                "file": "private/chamsion/doc/2代眼镜-g5t71/备忘.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "恢复出厂设置app开发文档"
+              "title": "备忘"
             }
           }
         ]
@@ -176,7 +176,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "格式化",
+                "query": "push",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -210,12 +210,16 @@
   },
   "active": "c107b08f0caa4f31",
   "lastOpenFiles": [
+    "private/chamsion/doc/2代眼镜-g5t71/README.md",
+    "private/chamsion/doc/2代眼镜-g5t71/备忘.md",
+    "posts/git：本地dev推送并同步到远程feature.md",
+    "private/daily/2026-12-07（50周）.md",
+    "private/chamsion/doc/2代眼镜-g5t71/恢复出厂设置/恢复出厂设置app开发文档.md",
     "private/chamsion/code/jl/out/jl7016g/app1204.utf8.log",
     "private/chamsion/code/jl/out/jl7016g/jl.txt",
     "private/chamsion/code/jl/out/jl7016g/app1204.log",
     "private/chamsion/code/CytG5T7/app1204.log",
     "private/chamsion/doc/2代眼镜-g5t71/佩戴检测/佩戴检测模块方案设计.md",
-    "private/chamsion/doc/2代眼镜-g5t71/恢复出厂设置/恢复出厂设置app开发文档.md",
     "private/chamsion/doc/1代眼镜-g5k61/总结/G5K6-7016固件功能开发总结-zhuangxiaodong.md",
     "private/chamsion/doc/2代眼镜-g5t71/视频录制分辨率/视频录制分辨率开发设计文档.md",
     "private/daily/2026-12-04（49周）.md",
@@ -226,7 +230,6 @@
     "private/chamsion/code/G6F9/sinhmicro-ss88nx-tws-demo-20241011-release/applications/src/in.txt",
     "private/chamsion/code/G6F9/sinhmicro-ss88nx-tws-demo-20241011-release/applications/src/code.exe",
     "private/chamsion/code/G6F9/sinhmicro-ss88nx-tws-demo-20241011-release/applications/src/Unlock.exe",
-    "private/chamsion/tools/unlock/decrypt_source-g6f9.ps1",
     "private/chamsion/code/G6F9/sinhmicro-ss88nx-tws-demo-20241011-release/factory_test_tool/产测操作指导书.md",
     "private/chamsion/code/G6F9/sinhmicro-ss88nx-tws-demo-20241011-release/factory_test_tool/产测串口协议说明书.md",
     "private/chamsion/code/G6F9/sinhmicro-ss88nx-tws-demo-20241011-release/factory_test_tool/产测串口协议说明书 - 副本.md",
@@ -239,8 +242,6 @@
     "private/chamsion/doc/1代眼镜-g5k61/备忘.md",
     "private/chamsion/doc/1代眼镜-g5k61/M1142011078LA - JL7016G Datasheet V1.md",
     "private/daily/2026-07-25（30周）.md",
-    "posts/git：本地dev推送并同步到远程feature.md",
-    "private/chamsion/doc/2代眼镜-g5t71/README.md",
     "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/code/PiHome_V1.13.0_SDK_V4.2.0/btsmart/src/main/assets/charging_case/320x172/screen/anim/unlock/ANI7.gif",
     "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/code/PiHome_V1.13.0_SDK_V4.2.0/btsmart/src/main/assets/charging_case/320x172/screen/anim/unlock/ANI5.gif",
     "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/code/PiHome_V1.13.0_SDK_V4.2.0/btsmart/src/main/assets/charging_case/320x172/screen/anim/unlock/ANI3.gif",
@@ -254,7 +255,6 @@
     "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/bt_demo/ATTConnect/README_en.md",
     "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/bt_demo/ATTConnect/README.md",
     "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/README_en.md",
-    "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/README.md",
-    "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ota_repo/README_en.md"
+    "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/README.md"
   ]
 }
