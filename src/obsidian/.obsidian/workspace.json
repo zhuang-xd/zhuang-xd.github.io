@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "private/daily/2026-12-08（50周）.md",
+                "file": "private/daily/2026-12-09（50周）.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -52,7 +52,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "2026-12-08（50周）"
+              "title": "2026-12-09（50周）"
             }
           }
         ],
@@ -235,9 +235,10 @@
   },
   "active": "03a2206bfdb5140c",
   "lastOpenFiles": [
+    "private/daily/2026-12-08（50周）.md",
+    "private/daily/2026-12-09（50周）.md",
     "attachments/images/Pasted image 20261208215315.png",
     "private/chamsion/doc/2代眼镜-g5t71/设备状态/设备状态_App开发文档.md",
-    "private/daily/2026-12-08（50周）.md",
     "attachments/images/Pasted image 20261208151022.png",
     "private/chamsion/doc/2代眼镜-g5t71/备忘.md",
     "private/chamsion/doc/2代眼镜-g5t71/README.md",
@@ -279,7 +280,6 @@
     "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/code/PiHome_V1.13.0_SDK_V4.2.0/btsmart/src/main/assets/charging_case/320x172/screen/anim/lock/ANI7.gif",
     "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/code/PiHome_V1.13.0_SDK_V4.2.0/btsmart/src/main/assets/charging_case/320x172/screen/anim/unlock/ANI2.gif",
     "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/code/PiHome_V1.13.0_SDK_V4.2.0/btsmart/src/main/assets/charging_case/320x172/screen/anim/lock/ANI6.gif",
-    "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/code/PiHome_V1.13.0_SDK_V4.2.0/btsmart/src/main/assets/charging_case/320x172/screen/anim/lock/ANI5.gif",
     "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/bt_demo/ATTConnect/README_en.md"
   ]
 }
