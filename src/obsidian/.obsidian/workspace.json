@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "private/daily/2026-12-09（50周）.md",
+                "file": "posts/adb替换android开机动画.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -52,7 +52,31 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "2026-12-09（50周）"
+              "title": "adb替换android开机动画"
+            }
+          },
+          {
+            "id": "3a143bce66dfde62",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "private/daily/2026-12-10（50周）.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "2026-12-10（50周）"
             }
           }
         ],
@@ -155,21 +179,6 @@
               "icon": "lucide-tags",
               "title": "标签"
             }
-          },
-          {
-            "id": "878205d02a9c0cdd",
-            "type": "leaf",
-            "state": {
-              "type": "outline",
-              "state": {
-                "file": "posts/git：拉取远程代码时和本地代码有冲突的解决方法.md",
-                "followCursor": false,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-list",
-              "title": "大纲"
-            }
           }
         ]
       }
@@ -201,7 +210,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "设备状态",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -211,13 +220,28 @@
               "icon": "lucide-search",
               "title": "搜索"
             }
+          },
+          {
+            "id": "878205d02a9c0cdd",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "posts/adb替换android开机动画.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
-    "width": 251.5
+    "width": 361.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -235,8 +259,22 @@
   },
   "active": "03a2206bfdb5140c",
   "lastOpenFiles": [
-    "private/daily/2026-12-08（50周）.md",
+    "private/daily/2026-12-10（50周）.md",
+    "posts/adb替换android开机动画.md",
+    "posts/claude code desktop接入第三方api.md",
+    "private/chamsion/android/f252/v5b61-定制实现记录.md",
+    "private/chamsion/tools/glass_v2/write_flash_command_2800BP_20250616/ota_boot_watch.bin",
+    "private/chamsion/tools/glass_v2/write_flash_command_2800BP_20250616/ota_boot_remap_7eb2e4fb26_nse_0827.bin",
+    "private/chamsion/tools/glass_v2/write_flash_command_2800BP_20250616/cp_subsys_bth.bin",
+    "private/chamsion/tools/glass_v2/write_flash_command_2800BP_20250616/bth_core.bin",
+    "private/chamsion/tools/glass_v2/write_flash_command_2800BP_20250616/best1700_watch_opt1.bin",
+    "private/chamsion/tools/glass_v2/write_flash_command_2800BP_20250616/pil_algo_vad_demo.dll",
+    "private/chamsion/tools/glass_v2/write_flash_command_2800BP_20250616/pil_algo_ifly_glasses_wakeup.dll",
+    "private/chamsion/tools/glass_v2/write_flash_command_2800BP_20250616/pil_algo_ifly_glasses_nr.dll",
+    "private/chamsion/tools/glass_v2/write_flash_command_2800BP_20250616/pil_algo_ifly_glasses_fanyi.dll",
+    "private/chamsion/tools/glass_v2/write_flash_command_2800BP_20250616/best1700_glass.bin",
     "private/daily/2026-12-09（50周）.md",
+    "private/daily/2026-12-08（50周）.md",
     "attachments/images/Pasted image 20261208215315.png",
     "private/chamsion/doc/2代眼镜-g5t71/设备状态/设备状态_App开发文档.md",
     "attachments/images/Pasted image 20261208151022.png",
@@ -245,21 +283,11 @@
     "posts/git：本地dev推送并同步到远程feature.md",
     "private/daily/2026-12-07（50周）.md",
     "private/chamsion/doc/2代眼镜-g5t71/恢复出厂设置/恢复出厂设置app开发文档.md",
-    "private/chamsion/code/jl/out/jl7016g/app1204.utf8.log",
-    "private/chamsion/code/jl/out/jl7016g/jl.txt",
-    "private/chamsion/code/jl/out/jl7016g/app1204.log",
-    "private/chamsion/code/CytG5T7/app1204.log",
     "private/chamsion/doc/2代眼镜-g5t71/佩戴检测/佩戴检测模块方案设计.md",
     "private/chamsion/doc/1代眼镜-g5k61/总结/G5K6-7016固件功能开发总结-zhuangxiaodong.md",
     "private/chamsion/doc/2代眼镜-g5t71/视频录制分辨率/视频录制分辨率开发设计文档.md",
     "private/daily/2026-12-04（49周）.md",
     "posts/git：重新编辑某一个提交记录.md",
-    "private/chamsion/code/G6F9/sinhmicro-ss88nx-tws-demo-20241011-release/applications/src/err.log.temp",
-    "private/chamsion/code/G6F9/sinhmicro-ss88nx-tws-demo-20241011-release/applications/src/err.log",
-    "private/chamsion/code/G6F9/sinhmicro-ss88nx-tws-demo-20241011-release/applications/src/run.log",
-    "private/chamsion/code/G6F9/sinhmicro-ss88nx-tws-demo-20241011-release/applications/src/in.txt",
-    "private/chamsion/code/G6F9/sinhmicro-ss88nx-tws-demo-20241011-release/applications/src/code.exe",
-    "private/chamsion/code/G6F9/sinhmicro-ss88nx-tws-demo-20241011-release/applications/src/Unlock.exe",
     "private/chamsion/code/G6F9/sinhmicro-ss88nx-tws-demo-20241011-release/factory_test_tool/产测操作指导书.md",
     "private/chamsion/code/G6F9/sinhmicro-ss88nx-tws-demo-20241011-release/factory_test_tool/产测串口协议说明书.md",
     "private/chamsion/code/G6F9/sinhmicro-ss88nx-tws-demo-20241011-release/factory_test_tool/产测串口协议说明书 - 副本.md",
@@ -269,9 +297,6 @@
     "posts/git：删除多个本地提交中间的某个提交.md",
     "posts/git：用dev分支隔离main上的待提交改动.md",
     "posts/git：拉取远程代码时和本地代码有冲突的解决方法.md",
-    "private/chamsion/doc/1代眼镜-g5k61/备忘.md",
-    "private/chamsion/doc/1代眼镜-g5k61/M1142011078LA - JL7016G Datasheet V1.md",
-    "private/daily/2026-07-25（30周）.md",
     "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/code/PiHome_V1.13.0_SDK_V4.2.0/btsmart/src/main/assets/charging_case/320x172/screen/anim/unlock/ANI7.gif",
     "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/code/PiHome_V1.13.0_SDK_V4.2.0/btsmart/src/main/assets/charging_case/320x172/screen/anim/unlock/ANI5.gif",
     "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/code/PiHome_V1.13.0_SDK_V4.2.0/btsmart/src/main/assets/charging_case/320x172/screen/anim/unlock/ANI3.gif",
@@ -279,7 +304,6 @@
     "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/code/PiHome_V1.13.0_SDK_V4.2.0/btsmart/src/main/assets/charging_case/320x172/screen/anim/unlock/ANI4.gif",
     "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/code/PiHome_V1.13.0_SDK_V4.2.0/btsmart/src/main/assets/charging_case/320x172/screen/anim/lock/ANI7.gif",
     "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/code/PiHome_V1.13.0_SDK_V4.2.0/btsmart/src/main/assets/charging_case/320x172/screen/anim/unlock/ANI2.gif",
-    "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/code/PiHome_V1.13.0_SDK_V4.2.0/btsmart/src/main/assets/charging_case/320x172/screen/anim/lock/ANI6.gif",
-    "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/bt_demo/ATTConnect/README_en.md"
+    "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/code/PiHome_V1.13.0_SDK_V4.2.0/btsmart/src/main/assets/charging_case/320x172/screen/anim/lock/ANI6.gif"
   ]
 }
