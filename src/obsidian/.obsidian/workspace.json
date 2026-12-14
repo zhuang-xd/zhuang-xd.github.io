@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261211-厂测命令-佩戴检测-shell版.md",
+                "file": "private/chamsion/doc/1代眼镜-g5k61/info/device_status_management.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "20261211-厂测命令-佩戴检测-shell版"
+              "title": "device_status_management"
             }
           },
           {
@@ -185,7 +185,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "热点",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -212,12 +212,11 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 361.5,
-    "collapsed": true
+    "width": 361.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -235,8 +234,12 @@
   },
   "active": "372339a30cb0147a",
   "lastOpenFiles": [
-    "private/daily/2026-12-11（50周）.md",
+    "private/daily/2026-07-28（31周）.md",
+    "private/daily/2026-07-27（31周）.md",
+    "private/chamsion/android/f252/v5b61-定制实现记录.md",
+    "private/daily/2026-12-14（51周）.md",
     "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261211-厂测命令-佩戴检测-shell版.md",
+    "private/daily/2026-12-11（50周）.md",
     "private/chamsion/doc/2代眼镜-g5t71/工厂模式/厂测命令-佩戴检测.md",
     "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261211-上位机厂测对接文档.md",
     "private/chamsion/android/f252/ex/实现说明_f252_public_8791_v0.md",
@@ -251,7 +254,6 @@
     "private/chamsion/code/jl/out/jl7016g/sdk/cpu/br28/tools/sdk.elf",
     "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/earphone/sdk_version.z.S.o",
     "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/earphone/sdk_version.z.S.d",
-    "private/chamsion/android/f252/v5b61-定制实现记录.md",
     "private/chamsion/android/f252/ex/logo.bmp",
     "private/chamsion/doc/2代眼镜-g5t71/设备状态/设备状态_App开发文档.md",
     "private/daily/2026-12-10（50周）.md",
@@ -272,9 +274,6 @@
     "private/chamsion/doc/2代眼镜-g5t71/视频录制分辨率/视频录制分辨率开发设计文档.md",
     "private/daily/2026-12-04（49周）.md",
     "posts/git：重新编辑某一个提交记录.md",
-    "private/chamsion/code/G6F9/sinhmicro-ss88nx-tws-demo-20241011-release/factory_test_tool/产测操作指导书.md",
-    "private/chamsion/code/G6F9/sinhmicro-ss88nx-tws-demo-20241011-release/factory_test_tool/产测串口协议说明书.md",
-    "private/chamsion/code/G6F9/sinhmicro-ss88nx-tws-demo-20241011-release/factory_test_tool/产测串口协议说明书 - 副本.md",
     "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/code/PiHome_V1.13.0_SDK_V4.2.0/btsmart/src/main/assets/charging_case/320x172/screen/anim/unlock/ANI7.gif",
     "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/code/PiHome_V1.13.0_SDK_V4.2.0/btsmart/src/main/assets/charging_case/320x172/screen/anim/unlock/ANI5.gif",
     "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/code/PiHome_V1.13.0_SDK_V4.2.0/btsmart/src/main/assets/charging_case/320x172/screen/anim/unlock/ANI3.gif",
