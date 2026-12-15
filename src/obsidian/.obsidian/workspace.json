@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "private/chamsion/doc/1代眼镜-g5k61/info/device_status_management.md",
+                "file": "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261211-厂测命令-佩戴检测-shell版.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "device_status_management"
+              "title": "20261211-厂测命令-佩戴检测-shell版"
             }
           },
           {
@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "private/daily/2026-12-11（50周）.md",
+                "file": "private/chamsion/doc/2代眼镜-g5t71/备忘.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -52,10 +52,11 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "2026-12-11（50周）"
+              "title": "备忘"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -159,7 +160,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 351.5
+    "width": 351.5,
+    "collapsed": true
   },
   "right": {
     "id": "0b41738d8e969a5f",
@@ -185,7 +187,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "热点",
+                "query": "push",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -232,53 +234,52 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "372339a30cb0147a",
+  "active": "0e98fdc21d0c01c2",
   "lastOpenFiles": [
+    "private/read/《Android系统源代码情景分析》.md",
+    "private/chamsion/code/jl/out/jl7016g/sdk/cpu/br28/tools/download/earphone/update-audio-tip-1215.ufw",
+    "private/chamsion/code/jl/out/jl7016g/sdk/cpu/br28/tools/download/earphone/null",
+    "private/chamsion/code/jl/out/jl7016g/sdk/cpu/br28/tools/sdk.elf",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/User/trans/CytTrans_core.c.o",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/earphone/sdk_version.z.S.o",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/User/trans/CytTrans_core.c.o-b217de79",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/User/trans/CytTrans_audio_capture.c.o",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/earphone/sdk_version.z.S.d",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/User/trans/CytTrans_core.c.d",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/User/low_power_debug.c.o",
+    "attachments/images/Pasted image 20261215173855.png",
+    "attachments/images/Pasted image 20261215170912.png",
+    "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261211-厂测命令-佩戴检测-shell版.md",
+    "private/daily/2026-12-11（50周）.md",
+    "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261211-厂测命令-佩戴检测-shell版 1.md",
+    "attachments/images/Pasted image 20261215134515.png",
+    "attachments/images/Pasted image 20261215113443.png",
+    "attachments/images/Pasted image 20261215113405.png",
+    "attachments/images/Pasted image 20261215113358.png",
+    "attachments/images/Pasted image 20261215113352.png",
+    "attachments/images/Pasted image 20261215113343.png",
+    "attachments/images/Pasted image 20261215113107.png",
+    "private/chamsion/doc/2代眼镜-g5t71/备忘.md",
+    "posts/git：本地dev推送并同步到远程feature.md",
+    "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261211-上位机厂测对接文档.md",
+    "private/chamsion/doc/1代眼镜-g5k61/info/device_status_management.md",
     "private/daily/2026-07-28（31周）.md",
     "private/daily/2026-07-27（31周）.md",
     "private/chamsion/android/f252/v5b61-定制实现记录.md",
     "private/daily/2026-12-14（51周）.md",
-    "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261211-厂测命令-佩戴检测-shell版.md",
-    "private/daily/2026-12-11（50周）.md",
     "private/chamsion/doc/2代眼镜-g5t71/工厂模式/厂测命令-佩戴检测.md",
-    "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261211-上位机厂测对接文档.md",
     "private/chamsion/android/f252/ex/实现说明_f252_public_8791_v0.md",
     "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261211-上位机厂测对接文档 1.md",
-    "private/chamsion/doc/2代眼镜-g5t71/未命名",
-    "private/chamsion/tools/glass_v2/ASS_CITTestTool_V1.0.3/testlog/G5T712604R00287_005056C00008_20261211142415.log",
-    "private/chamsion/code/jl/out/jl7016g/sdk/cpu/br28/tools/download/earphone/update-test-01.ufw",
-    "private/chamsion/code/jl/out/jl7016g/sdk/cpu/br28/tools/download/earphone/null",
-    "private/chamsion/code/jl/out/jl7016g/sdk/cpu/br28/tools/download/earphone/update.ufw",
-    "private/chamsion/code/jl/out/jl7016g/sdk/cpu/br28/tools/bank16.bin",
-    "private/chamsion/code/jl/out/jl7016g/sdk/cpu/br28/tools/bank15.bin",
-    "private/chamsion/code/jl/out/jl7016g/sdk/cpu/br28/tools/sdk.elf",
-    "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/earphone/sdk_version.z.S.o",
-    "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/earphone/sdk_version.z.S.d",
     "private/chamsion/android/f252/ex/logo.bmp",
     "private/chamsion/doc/2代眼镜-g5t71/设备状态/设备状态_App开发文档.md",
     "private/daily/2026-12-10（50周）.md",
-    "private/chamsion/doc/2代眼镜-g5t71/硬件-数据手册/PixPin_2026-12-08_14-58-44.png",
     "posts/adb替换android开机动画.md",
     "posts/claude code desktop接入第三方api.md",
     "private/daily/2026-12-09（50周）.md",
     "private/daily/2026-12-08（50周）.md",
-    "attachments/images/Pasted image 20261208215315.png",
-    "attachments/images/Pasted image 20261208151022.png",
-    "private/chamsion/doc/2代眼镜-g5t71/备忘.md",
     "private/chamsion/doc/2代眼镜-g5t71/README.md",
-    "posts/git：本地dev推送并同步到远程feature.md",
     "private/daily/2026-12-07（50周）.md",
     "private/chamsion/doc/2代眼镜-g5t71/恢复出厂设置/恢复出厂设置app开发文档.md",
-    "private/chamsion/doc/2代眼镜-g5t71/佩戴检测/佩戴检测模块方案设计.md",
-    "private/chamsion/doc/1代眼镜-g5k61/总结/G5K6-7016固件功能开发总结-zhuangxiaodong.md",
-    "private/chamsion/doc/2代眼镜-g5t71/视频录制分辨率/视频录制分辨率开发设计文档.md",
-    "private/daily/2026-12-04（49周）.md",
-    "posts/git：重新编辑某一个提交记录.md",
-    "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/code/PiHome_V1.13.0_SDK_V4.2.0/btsmart/src/main/assets/charging_case/320x172/screen/anim/unlock/ANI7.gif",
-    "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/code/PiHome_V1.13.0_SDK_V4.2.0/btsmart/src/main/assets/charging_case/320x172/screen/anim/unlock/ANI5.gif",
-    "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/code/PiHome_V1.13.0_SDK_V4.2.0/btsmart/src/main/assets/charging_case/320x172/screen/anim/unlock/ANI3.gif",
-    "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/code/PiHome_V1.13.0_SDK_V4.2.0/btsmart/src/main/assets/charging_case/320x172/screen/anim/unlock/ANI6.gif",
-    "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/code/PiHome_V1.13.0_SDK_V4.2.0/btsmart/src/main/assets/charging_case/320x172/screen/anim/unlock/ANI4.gif",
-    "private/chamsion/code/jl/out/jl7016g/_analysis/ota1117/jl_ble_repo/code/PiHome_V1.13.0_SDK_V4.2.0/btsmart/src/main/assets/charging_case/320x172/screen/anim/lock/ANI7.gif"
+    "private/chamsion/doc/2代眼镜-g5t71/佩戴检测/佩戴检测模块方案设计.md"
   ]
 }
