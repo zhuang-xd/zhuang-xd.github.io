@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "private/chamsion/doc/2代眼镜-g5t71/备忘.md",
+                "file": "private/read/《Android系统源代码情景分析》.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -52,7 +52,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "备忘"
+              "title": "《Android系统源代码情景分析》"
             }
           }
         ],
@@ -218,7 +218,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 361.5
+    "width": 361.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -236,20 +237,23 @@
   },
   "active": "0e98fdc21d0c01c2",
   "lastOpenFiles": [
+    "attachments/images/Pasted image 20261216100944.png",
+    "attachments/images/Pasted image 20261216100750.png",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/common/third_party_profile/tuya_protocol/sdk/src/tuya_ble_main.c.d",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/common/third_party_profile/tuya_protocol/sdk/src/tuya_ble_heap.c.d",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/common/third_party_profile/tuya_protocol/port/tuya_ble_port_JL.c.d",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/common/third_party_profile/tuya_protocol/port/tuya_ble_port_peripheral.c.o",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/common/third_party_profile/tuya_protocol/port/tuya_ble_port_JL.c.o",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/common/third_party_profile/tuya_protocol/port/tuya_ble_port_peripheral.c.d",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/common/third_party_profile/tuya_protocol/port/tuya_ble_port.c.o",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/common/third_party_profile/tuya_protocol/port/tuya_ble_port.c.d",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/common/third_party_profile/tuya_protocol/port",
+    "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/common/third_party_profile/tuya_protocol/extern_components/mbedtls/sha256.c.o",
+    "private/chamsion/doc/2代眼镜-g5t71/备忘.md",
+    "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261211-厂测命令-佩戴检测-shell版.md",
     "private/read/《Android系统源代码情景分析》.md",
-    "private/chamsion/code/jl/out/jl7016g/sdk/cpu/br28/tools/download/earphone/update-audio-tip-1215.ufw",
-    "private/chamsion/code/jl/out/jl7016g/sdk/cpu/br28/tools/download/earphone/null",
-    "private/chamsion/code/jl/out/jl7016g/sdk/cpu/br28/tools/sdk.elf",
-    "private/chamsion/code/jl/out/jl7016g/sdk/objs/User/trans/CytTrans_core.c.o",
-    "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/earphone/sdk_version.z.S.o",
-    "private/chamsion/code/jl/out/jl7016g/sdk/objs/User/trans/CytTrans_core.c.o-b217de79",
-    "private/chamsion/code/jl/out/jl7016g/sdk/objs/User/trans/CytTrans_audio_capture.c.o",
-    "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/earphone/sdk_version.z.S.d",
-    "private/chamsion/code/jl/out/jl7016g/sdk/objs/User/trans/CytTrans_core.c.d",
-    "private/chamsion/code/jl/out/jl7016g/sdk/objs/User/low_power_debug.c.o",
     "attachments/images/Pasted image 20261215173855.png",
     "attachments/images/Pasted image 20261215170912.png",
-    "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261211-厂测命令-佩戴检测-shell版.md",
     "private/daily/2026-12-11（50周）.md",
     "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261211-厂测命令-佩戴检测-shell版 1.md",
     "attachments/images/Pasted image 20261215134515.png",
@@ -259,7 +263,6 @@
     "attachments/images/Pasted image 20261215113352.png",
     "attachments/images/Pasted image 20261215113343.png",
     "attachments/images/Pasted image 20261215113107.png",
-    "private/chamsion/doc/2代眼镜-g5t71/备忘.md",
     "posts/git：本地dev推送并同步到远程feature.md",
     "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261211-上位机厂测对接文档.md",
     "private/chamsion/doc/1代眼镜-g5k61/info/device_status_management.md",
@@ -270,7 +273,6 @@
     "private/chamsion/doc/2代眼镜-g5t71/工厂模式/厂测命令-佩戴检测.md",
     "private/chamsion/android/f252/ex/实现说明_f252_public_8791_v0.md",
     "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261211-上位机厂测对接文档 1.md",
-    "private/chamsion/android/f252/ex/logo.bmp",
     "private/chamsion/doc/2代眼镜-g5t71/设备状态/设备状态_App开发文档.md",
     "private/daily/2026-12-10（50周）.md",
     "posts/adb替换android开机动画.md",
