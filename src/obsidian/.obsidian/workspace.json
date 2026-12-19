@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "9cdd8542798e823b",
+        "id": "5f5e7f964cb31127",
         "type": "tabs",
         "children": [
           {
-            "id": "372339a30cb0147a",
+            "id": "532f12e87e7ab98e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261211-厂测命令-佩戴检测-shell版.md",
+                "file": "private/chamsion/doc/1代眼镜-g5k61/剩余容量/剩余容量查询 App 开发文档.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,35 +28,10 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "20261211-厂测命令-佩戴检测-shell版"
-            }
-          },
-          {
-            "id": "0e98fdc21d0c01c2",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "private/chamsion/doc/2代眼镜-g5t71/备忘.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "备忘"
+              "title": "剩余容量查询 App 开发文档"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -160,8 +135,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 351.5,
-    "collapsed": true
+    "width": 351.5
   },
   "right": {
     "id": "0b41738d8e969a5f",
@@ -234,26 +208,33 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "0e98fdc21d0c01c2",
+  "active": "532f12e87e7ab98e",
   "lastOpenFiles": [
+    "private/chamsion/doc/1代眼镜-g5k61/协议/穿戴检测_识图分辨率_录像时长接口说明.md",
+    "private/chamsion/doc/1代眼镜-g5k61/剩余容量/剩余容量查询 App 开发文档.md",
+    "private/chamsion/doc/1代眼镜-g5k61/协议/BLE_WIFI传输协议源码实现分析.md",
+    "private/chamsion/doc/1代眼镜-g5k61/协议/GX8002固件需求文档-20260302.pdf",
+    "private/chamsion/doc/2代眼镜-g5t71/备忘.md",
+    "private/chamsion/doc/1代眼镜-g5k61/剩余容量",
     "posts/git：拉取远程代码时和本地代码有冲突的解决方法.md",
+    "private/chamsion/doc/2代眼镜-g5t71/剩余容量/剩余容量查询 App 开发文档.md",
+    "private/chamsion/code/jl/out/jl7016g/sdk/cpu/br28/tools/download/earphone/update.ufw",
+    "private/chamsion/code/jl/out/jl7016g/sdk/user/trans/CytTrans_core.h.temp",
+    "private/chamsion/code/jl/out/jl7016g/sdk/user/bluetooth_spp_user.h.temp",
+    "private/chamsion/code/jl/out/jl7016g/sdk/user/user_ble_ai_voice.h.temp",
+    "private/chamsion/code/jl/out/jl7016g/sdk/user/user_ble_ai_voice.c.temp",
+    "private/chamsion/code/jl/out/jl7016g/sdk/user/bluetooth_spp_user.c.temp",
+    "private/chamsion/doc/2代眼镜-g5t71/佩戴检测/佩戴检测app开发文档.md",
+    "private/chamsion/doc/2代眼镜-g5t71/功耗测试/功耗测试.md",
+    "private/chamsion/doc/2代眼镜-g5t71/剩余容量",
+    "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261211-厂测命令-佩戴检测-shell版.md",
+    "private/daily/2026-12-18（51周）.md",
     "private/chamsion/doc/2代眼镜-g5t71/视频录制分辨率/视频录制分辨率开发设计文档.md",
     "private/chamsion/doc/2代眼镜-g5t71/视频录制分辨率/视频录制分辨率app开发文档.md",
     "private/read/《Android系统源代码情景分析》.md",
     "private/chamsion/tools/glass_v2/write_flash_command_2800BP_20250616/flash-menu-template-2800BPZE7-Glass-test-bin-0287-2.bat",
-    "private/chamsion/tools/glass_v2/write_flash_command_2800BP_20250616/flash-menu-template-2800BPZE7-Glass-test-bin-0287--2.bat",
-    "private/chamsion/tools/glass_v2/write_flash_command_2800BP_20250616/flash-menu-template-2800BPZE7-Glass-test-bin-0287 - 副本.bat",
     "attachments/images/Pasted image 20261216100944.png",
     "attachments/images/Pasted image 20261216100750.png",
-    "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/common/third_party_profile/tuya_protocol/sdk/src/tuya_ble_main.c.d",
-    "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/common/third_party_profile/tuya_protocol/sdk/src/tuya_ble_heap.c.d",
-    "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/common/third_party_profile/tuya_protocol/port/tuya_ble_port_JL.c.d",
-    "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/common/third_party_profile/tuya_protocol/port/tuya_ble_port_peripheral.c.o",
-    "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/common/third_party_profile/tuya_protocol/port/tuya_ble_port_JL.c.o",
-    "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/common/third_party_profile/tuya_protocol/port/tuya_ble_port_peripheral.c.d",
-    "private/chamsion/code/jl/out/jl7016g/sdk/objs/apps/common/third_party_profile/tuya_protocol/port/tuya_ble_port.c.o",
-    "private/chamsion/doc/2代眼镜-g5t71/备忘.md",
-    "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261211-厂测命令-佩戴检测-shell版.md",
     "attachments/images/Pasted image 20261215173855.png",
     "attachments/images/Pasted image 20261215170912.png",
     "private/daily/2026-12-11（50周）.md",
@@ -274,13 +255,6 @@
     "private/chamsion/doc/2代眼镜-g5t71/工厂模式/厂测命令-佩戴检测.md",
     "private/chamsion/android/f252/ex/实现说明_f252_public_8791_v0.md",
     "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261211-上位机厂测对接文档 1.md",
-    "private/chamsion/doc/2代眼镜-g5t71/设备状态/设备状态_App开发文档.md",
-    "private/daily/2026-12-10（50周）.md",
-    "posts/adb替换android开机动画.md",
-    "posts/claude code desktop接入第三方api.md",
-    "private/daily/2026-12-09（50周）.md",
-    "private/daily/2026-12-08（50周）.md",
-    "private/chamsion/doc/2代眼镜-g5t71/README.md",
-    "private/daily/2026-12-07（50周）.md"
+    "private/chamsion/doc/2代眼镜-g5t71/设备状态/设备状态_App开发文档.md"
   ]
 }
