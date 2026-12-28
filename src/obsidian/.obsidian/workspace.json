@@ -13,10 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "private/chamsion/doc/1代眼镜-g5k61/剩余容量/剩余容量查询 App 开发文档.md",
+                "file": "private/daily/2026-12-28（53周）.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": true,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -28,7 +30,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "剩余容量查询 App 开发文档"
+              "title": "2026-12-28（53周）"
             }
           }
         ]
@@ -210,8 +212,9 @@
   },
   "active": "532f12e87e7ab98e",
   "lastOpenFiles": [
-    "private/chamsion/doc/1代眼镜-g5k61/协议/穿戴检测_识图分辨率_录像时长接口说明.md",
     "private/chamsion/doc/1代眼镜-g5k61/剩余容量/剩余容量查询 App 开发文档.md",
+    "private/daily/2026-12-28（53周）.md",
+    "private/chamsion/doc/1代眼镜-g5k61/协议/穿戴检测_识图分辨率_录像时长接口说明.md",
     "private/chamsion/doc/1代眼镜-g5k61/协议/BLE_WIFI传输协议源码实现分析.md",
     "private/chamsion/doc/1代眼镜-g5k61/协议/GX8002固件需求文档-20260302.pdf",
     "private/chamsion/doc/2代眼镜-g5t71/备忘.md",
@@ -254,7 +257,6 @@
     "private/daily/2026-12-14（51周）.md",
     "private/chamsion/doc/2代眼镜-g5t71/工厂模式/厂测命令-佩戴检测.md",
     "private/chamsion/android/f252/ex/实现说明_f252_public_8791_v0.md",
-    "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261211-上位机厂测对接文档 1.md",
-    "private/chamsion/doc/2代眼镜-g5t71/设备状态/设备状态_App开发文档.md"
+    "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261211-上位机厂测对接文档 1.md"
   ]
 }
