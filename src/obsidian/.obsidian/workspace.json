@@ -32,8 +32,35 @@
               "icon": "lucide-file",
               "title": "2026-12-28（53周）"
             }
+          },
+          {
+            "id": "b9ec535e1d2cf90d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "private/daily/2026-12-29（53周）.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "2026-12-29（53周）"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -210,32 +237,34 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "532f12e87e7ab98e",
+  "active": "b9ec535e1d2cf90d",
   "lastOpenFiles": [
-    "private/chamsion/doc/1代眼镜-g5k61/剩余容量/剩余容量查询 App 开发文档.md",
+    "private/chamsion/tools/glass_v2/G5T71_CITTestTool(MES)_V3.1.0/testlog/G5T71234567889_FC4CEA201E3B_20261229204120_serial.log",
+    "private/chamsion/tools/glass_v2/G5T71_CITTestTool(MES)_V3.1.0/testlog/G5T71234567889_FC4CEA201E3B_20261229204120.log",
+    "private/chamsion/tools/glass_v2/G5T71_CITTestTool(MES)_V3.1.0/testlog/G5T7123456789_FC4CEA201E3B_20261229204107.log",
+    "private/chamsion/tools/glass_v2/G5T71_CITTestTool(MES)_V3.1.0/testlog/G5T7123456789_005056C00001_20261229171619_serial.log",
+    "private/chamsion/tools/glass_v2/G5T71_CITTestTool(MES)_V3.1.0/testlog/G5T7123456789_005056C00001_20261229171619.log",
+    "private/chamsion/tools/glass_v2/G5T71_CITTestTool(MES)_V3.1.0/testlog/G5T7123456789_005056C00001_20261229171600_serial.log",
+    "private/chamsion/tools/glass_v2/G5T71_CITTestTool(MES)_V3.1.0/testlog/G5T7123456789_005056C00001_20261229171600.log",
+    "private/chamsion/tools/glass_v2/G5T71_CITTestTool(MES)_V3.1.0/testlog/G5T7123456789_005056C00001_20261229171545.log",
+    "private/chamsion/tools/glass_v2/G5T71_CITTestTool(MES)_V3.1.0/testlog/G5T7123456789_005056C00001_20261229171507.log",
+    "private/chamsion/tools/glass_v1/G5K6_MAIN_PCB_V3.1_20260403/G5K6_MAINP_PCB_V3.0-20260403_1740.pcb",
+    "private/chamsion/tools/glass_v1/G5K6_MAIN_PCB_V3.1_20260403/G5K6_MB_SCH_V3.1-2026_0403_1608.sch",
     "private/daily/2026-12-28（53周）.md",
+    "private/daily/2026-12-29（53周）.md",
+    "private/chamsion/doc/1代眼镜-g5k61/剩余容量/剩余容量查询 App 开发文档.md",
     "private/chamsion/doc/1代眼镜-g5k61/协议/穿戴检测_识图分辨率_录像时长接口说明.md",
     "private/chamsion/doc/1代眼镜-g5k61/协议/BLE_WIFI传输协议源码实现分析.md",
-    "private/chamsion/doc/1代眼镜-g5k61/协议/GX8002固件需求文档-20260302.pdf",
     "private/chamsion/doc/2代眼镜-g5t71/备忘.md",
-    "private/chamsion/doc/1代眼镜-g5k61/剩余容量",
     "posts/git：拉取远程代码时和本地代码有冲突的解决方法.md",
     "private/chamsion/doc/2代眼镜-g5t71/剩余容量/剩余容量查询 App 开发文档.md",
-    "private/chamsion/code/jl/out/jl7016g/sdk/cpu/br28/tools/download/earphone/update.ufw",
-    "private/chamsion/code/jl/out/jl7016g/sdk/user/trans/CytTrans_core.h.temp",
-    "private/chamsion/code/jl/out/jl7016g/sdk/user/bluetooth_spp_user.h.temp",
-    "private/chamsion/code/jl/out/jl7016g/sdk/user/user_ble_ai_voice.h.temp",
-    "private/chamsion/code/jl/out/jl7016g/sdk/user/user_ble_ai_voice.c.temp",
-    "private/chamsion/code/jl/out/jl7016g/sdk/user/bluetooth_spp_user.c.temp",
     "private/chamsion/doc/2代眼镜-g5t71/佩戴检测/佩戴检测app开发文档.md",
     "private/chamsion/doc/2代眼镜-g5t71/功耗测试/功耗测试.md",
-    "private/chamsion/doc/2代眼镜-g5t71/剩余容量",
     "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261211-厂测命令-佩戴检测-shell版.md",
     "private/daily/2026-12-18（51周）.md",
     "private/chamsion/doc/2代眼镜-g5t71/视频录制分辨率/视频录制分辨率开发设计文档.md",
     "private/chamsion/doc/2代眼镜-g5t71/视频录制分辨率/视频录制分辨率app开发文档.md",
     "private/read/《Android系统源代码情景分析》.md",
-    "private/chamsion/tools/glass_v2/write_flash_command_2800BP_20250616/flash-menu-template-2800BPZE7-Glass-test-bin-0287-2.bat",
     "attachments/images/Pasted image 20261216100944.png",
     "attachments/images/Pasted image 20261216100750.png",
     "attachments/images/Pasted image 20261215173855.png",
@@ -255,8 +284,6 @@
     "private/daily/2026-07-27（31周）.md",
     "private/chamsion/android/f252/v5b61-定制实现记录.md",
     "private/daily/2026-12-14（51周）.md",
-    "private/chamsion/doc/2代眼镜-g5t71/工厂模式/厂测命令-佩戴检测.md",
-    "private/chamsion/android/f252/ex/实现说明_f252_public_8791_v0.md",
-    "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261211-上位机厂测对接文档 1.md"
+    "private/chamsion/doc/2代眼镜-g5t71/工厂模式/厂测命令-佩戴检测.md"
   ]
 }
