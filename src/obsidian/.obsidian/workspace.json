@@ -39,7 +39,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "private/daily/2026-12-29（53周）.md",
+                "file": "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261230-fsmode-厂测会话与上位机测试命令修复总结.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -56,7 +56,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "2026-12-29（53周）"
+              "title": "20261230-fsmode-厂测会话与上位机测试命令修复总结"
             }
           }
         ],
@@ -190,7 +190,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "push",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -239,19 +239,25 @@
   },
   "active": "b9ec535e1d2cf90d",
   "lastOpenFiles": [
-    "private/chamsion/tools/glass_v2/G5T71_CITTestTool(MES)_V3.1.0/testlog/G5T71234567889_FC4CEA201E3B_20261229204120_serial.log",
-    "private/chamsion/tools/glass_v2/G5T71_CITTestTool(MES)_V3.1.0/testlog/G5T71234567889_FC4CEA201E3B_20261229204120.log",
-    "private/chamsion/tools/glass_v2/G5T71_CITTestTool(MES)_V3.1.0/testlog/G5T7123456789_FC4CEA201E3B_20261229204107.log",
-    "private/chamsion/tools/glass_v2/G5T71_CITTestTool(MES)_V3.1.0/testlog/G5T7123456789_005056C00001_20261229171619_serial.log",
-    "private/chamsion/tools/glass_v2/G5T71_CITTestTool(MES)_V3.1.0/testlog/G5T7123456789_005056C00001_20261229171619.log",
-    "private/chamsion/tools/glass_v2/G5T71_CITTestTool(MES)_V3.1.0/testlog/G5T7123456789_005056C00001_20261229171600_serial.log",
-    "private/chamsion/tools/glass_v2/G5T71_CITTestTool(MES)_V3.1.0/testlog/G5T7123456789_005056C00001_20261229171600.log",
-    "private/chamsion/tools/glass_v2/G5T71_CITTestTool(MES)_V3.1.0/testlog/G5T7123456789_005056C00001_20261229171545.log",
-    "private/chamsion/tools/glass_v2/G5T71_CITTestTool(MES)_V3.1.0/testlog/G5T7123456789_005056C00001_20261229171507.log",
-    "private/chamsion/tools/glass_v1/G5K6_MAIN_PCB_V3.1_20260403/G5K6_MAINP_PCB_V3.0-20260403_1740.pcb",
-    "private/chamsion/tools/glass_v1/G5K6_MAIN_PCB_V3.1_20260403/G5K6_MB_SCH_V3.1-2026_0403_1608.sch",
-    "private/daily/2026-12-28（53周）.md",
+    "private/chamsion/doc/2代眼镜-g5t71/工厂模式/工厂模式6350版本号查询命令说明.md",
+    "private/chamsion/doc/1代眼镜-g5k61/总结/G5K6-7016固件功能开发总结-zhuangxiaodong.md",
+    "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261230-fsmode-厂测会话与上位机测试命令修复总结.md",
+    "private/chamsion/tools/glass_v2/G5T7_SUB_PCB_V1.4_20260720_1532/~$G5T7_SUB_SCH_V1.4_20251223_1958.sch.inf",
+    "private/chamsion/tools/glass_v2/G5T7_MAIN_PCB_V1.4_2026_0720_1530/~$G5T7_MB_SCH_V1.4_2025_1225_2110.sch.inf",
+    "private/chamsion/tools/glass_v2/G5T7_CAM_FPC_V1.4_20260401-1020/~$G5T7_CAM_FPC_V1.4_20260401-1020.pcb.inf",
+    "private/chamsion/tools/glass_v2/G5T7_CAM_FPC_V1.4_20260401-1020/~$G5T7_CAM_FPC_SCH_V1.2_20250922_1500.sch.inf",
+    "private/chamsion/tools/glass_v2/G5T7_CAM_FPC_V1.4_20260401-1020/G5T7_CAM_FPC_SCH_V1.2_20250922_1500.sch",
+    "private/chamsion/tools/glass_v2/G5T7_CAM_FPC_V1.4_20260401-1020/G5T7_CAM_FPC_V1.4_20260401-1020.pcb",
+    "private/chamsion/tools/glass_v2/G5T7_CAM_FPC_V1.4_20260401-1020",
+    "private/chamsion/tools/glass_v2/SUB_PCB/V1.4/G5T7_SUB_PCB_V1.4_贴片文件_20260722.rar",
+    "private/chamsion/tools/glass_v2/SUB_PCB/V1.4/G5T7_SUB_PCB_V1.4_夹具文件_20260722.rar",
+    "private/chamsion/tools/glass_v2/SUB_PCB/V1.4/G5T7_SUB_PCB_V1.4_加工文件_20260722.rar",
+    "private/chamsion/doc/2代眼镜-g5t71/总结/G5T7-2800固件功能开发总结-zhuangxiaodong.md",
+    "private/daily/2026-07-30（31周）.md",
+    "private/chamsion/doc/2代眼镜-g5t71/恢复出厂设置/恢复出厂设置app开发文档.md",
+    "private/daily/2026-12-30（53周）.md",
     "private/daily/2026-12-29（53周）.md",
+    "private/daily/2026-12-28（53周）.md",
     "private/chamsion/doc/1代眼镜-g5k61/剩余容量/剩余容量查询 App 开发文档.md",
     "private/chamsion/doc/1代眼镜-g5k61/协议/穿戴检测_识图分辨率_录像时长接口说明.md",
     "private/chamsion/doc/1代眼镜-g5k61/协议/BLE_WIFI传输协议源码实现分析.md",
@@ -278,12 +284,6 @@
     "attachments/images/Pasted image 20261215113352.png",
     "attachments/images/Pasted image 20261215113343.png",
     "posts/git：本地dev推送并同步到远程feature.md",
-    "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261211-上位机厂测对接文档.md",
-    "private/chamsion/doc/1代眼镜-g5k61/info/device_status_management.md",
-    "private/daily/2026-07-28（31周）.md",
-    "private/daily/2026-07-27（31周）.md",
-    "private/chamsion/android/f252/v5b61-定制实现记录.md",
-    "private/daily/2026-12-14（51周）.md",
-    "private/chamsion/doc/2代眼镜-g5t71/工厂模式/厂测命令-佩戴检测.md"
+    "private/chamsion/doc/2代眼镜-g5t71/工厂模式/20261211-上位机厂测对接文档.md"
   ]
 }
